@@ -1,0 +1,47 @@
+.nav-header {
+  display: flex;
+  justify-content: center;
+  background-color: #272727;
+  padding: 20px;
+}
+
+.nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1110px;
+}
+
+.website-logo {
+  width: 120px;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 120px;
+}
+
+.nav-link {
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 16px;
+  color: #f8fafc;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.logout-desktop-btn {
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 14px;
+  color: #ffffff;
+  background-color: #6366f1;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  outline: none;
+}

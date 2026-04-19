@@ -1,0 +1,106 @@
+.link-item {
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+}
+
+.job-item {
+  background-color: #272727;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-title-location-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-title-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.company-logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 16px;
+}
+
+.title-heading {
+  font-size: 20px;
+  color: #f8fafc;
+  margin: 0 0 6px 0;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+}
+
+.star-icon {
+  color: #fbbf24;
+  margin-right: 4px;
+}
+
+.rating-text {
+  font-size: 16px;
+  color: #f8fafc;
+  margin: 0;
+  font-weight: bold;
+}
+
+.location-package-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icon-container {
+  display: flex;
+  align-items: center;
+}
+
+.icon-info {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+}
+
+.icon {
+  color: #f8fafc;
+  margin-right: 6px;
+}
+
+.icon-text {
+  font-size: 14px;
+  color: #f8fafc;
+  margin: 0;
+}
+
+.package-text {
+  font-size: 16px;
+  color: #f8fafc;
+  font-weight: bold;
+}
+
+.item-separator {
+  border: 1px solid #475569;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.description-heading {
+  font-size: 18px;
+  color: #f8fafc;
+  margin-bottom: 10px;
+}
+
+.description-text {
+  font-size: 14px;
+  color: #f1f5f9;
+  line-height: 1.5;
+}

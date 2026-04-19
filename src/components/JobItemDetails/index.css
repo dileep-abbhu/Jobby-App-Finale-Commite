@@ -1,0 +1,169 @@
+.job-item-details-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #000000;
+  min-height: 90vh;
+  padding: 30px 20px;
+}
+
+.job-details-view-container {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.job-details-card {
+  background-color: #272727;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+/* (Reuse common classes from JobCard like .logo-title-container, .star-icon, etc. or duplicate them here if scoping is an issue. Since these are global classes in standard CSS without modules, they will apply automatically if names match. I'll add specific ones here.) */
+
+.description-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.visit-link {
+  color: #6366f1;
+  font-size: 16px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.job-description {
+  font-size: 16px;
+  color: #f1f5f9;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.skills-heading {
+  font-size: 20px;
+  color: #f8fafc;
+  margin-bottom: 20px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  width: 30%;
+  margin-bottom: 20px;
+  margin-right: 20px;
+}
+
+.skill-img {
+  width: 40px;
+  margin-right: 12px;
+}
+
+.skill-name {
+  color: #f1f5f9;
+  font-size: 16px;
+}
+
+.life-heading {
+  font-size: 20px;
+  color: #f8fafc;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+.life-at-company-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+@media screen and (max-width: 767px) {
+  .life-at-company-container {
+    flex-direction: column;
+  }
+}
+
+.life-description {
+  color: #f1f5f9;
+  font-size: 16px;
+  line-height: 1.6;
+  width: 60%;
+  margin-right: 20px;
+}
+
+@media screen and (max-width: 767px) {
+  .life-description {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+.life-img {
+  width: 35%;
+}
+
+@media screen and (max-width: 767px) {
+  .life-img {
+    width: 100%;
+  }
+}
+
+/* Similar Jobs */
+.similar-jobs-heading {
+  font-size: 24px;
+  color: #f8fafc;
+  margin-bottom: 20px;
+}
+
+.similar-jobs-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  list-style: none;
+  padding: 0;
+}
+
+.similar-job-item {
+  background-color: #272727;
+  border-radius: 12px;
+  padding: 24px;
+  width: 32%;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (max-width: 767px) {
+  .similar-job-item {
+    width: 100%;
+  }
+}
+
+.similar-job-item .description-heading {
+  margin-top: 16px;
+}
+
+.similar-job-item .job-description {
+  margin-bottom: 16px;
+}
+
+/* Failure View (Specific to Details page if needed, otherwise reuses classes) */
+.failure-view-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  text-align: center;
+}

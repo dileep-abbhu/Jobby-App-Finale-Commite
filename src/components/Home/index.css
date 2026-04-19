@@ -1,0 +1,56 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+}
+
+/* For mobile responsiveness, you might want a media query to swap the bg image */
+@media screen and (max-width: 767px) {
+  .home-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
+  }
+}
+
+.home-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 90%;
+  max-width: 1110px;
+}
+
+.home-heading {
+  font-family: 'Roboto';
+  font-weight: bold;
+  font-size: 48px;
+  color: #f8fafc;
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+
+.home-description {
+  font-family: 'Roboto';
+  font-size: 20px;
+  color: #f8fafc;
+  margin-bottom: 32px;
+  line-height: 1.5;
+  max-width: 500px;
+}
+
+.find-jobs-btn {
+  font-family: 'Roboto';
+  font-weight: bold;
+  font-size: 14px;
+  color: #ffffff;
+  background-color: #6366f1;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 24px;
+  cursor: pointer;
+}
