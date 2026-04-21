@@ -10,7 +10,6 @@ import NotFound from './components/NotFound'
 
 import './App.css'
 
-// These are the lists used in the application. You can move them to any component needed.
 const employmentTypesList = [
   {
     label: 'Full Time',
@@ -49,6 +48,29 @@ const salaryRangesList = [
   },
 ]
 
+const locationsList = [
+  {
+    label: 'Hyderabad',
+    locationId: 'HYDERABAD',
+  },
+  {
+    label: 'Delhi',
+    locationId: 'DELHI',
+  },
+  {
+    label: 'Bangalore',
+    locationId: 'BANGALORE',
+  },
+  {
+    label: 'Chennai',
+    locationId: 'CHENNAI',
+  },
+  {
+    label: 'Mumbai',
+    locationId: 'MUMBAI',
+  },
+]
+
 class App extends Component {
   render() {
     return (
@@ -63,12 +85,13 @@ class App extends Component {
               {...props}
               employmentTypesList={employmentTypesList}
               salaryRangesList={salaryRangesList}
+              locationsList={locationsList}
             />
           )}
         />
         <ProtectedRoute exact path="/jobs/:id" component={JobItemDetails} />
-        <Route path="/bad-path" component={NotFound} />
-        <Redirect to="bad-path" />
+        <Route path="/not-found" component={NotFound} />
+        <Redirect to="/not-found" />
       </Switch>
     )
   }
